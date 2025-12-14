@@ -24,4 +24,4 @@ jobs:
         context: .
         push: true
         # REPLACE THIS WITH YOUR USERNAME
-        tags: BharaniChandraP/my-monitor:latest
+        tags: bharanichandra/my-monitor:latest
