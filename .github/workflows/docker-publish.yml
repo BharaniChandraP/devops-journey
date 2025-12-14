@@ -23,5 +23,5 @@ jobs:
       with:
         context: .
         push: true
-        # REPLACE THIS WITH YOUR USERNAME
+        # WE FIXED THE TYPO HERE:
         tags: bharanichandra/my-monitor:latest
